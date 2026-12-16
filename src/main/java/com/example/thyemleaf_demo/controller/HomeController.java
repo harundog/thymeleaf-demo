@@ -13,7 +13,7 @@ public class HomeController {
     @GetMapping("/")
     public String home(Model model) {
         String now = LocalDateTime.now().format(DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm:ss"));
-        model.addAttribute("message", "Spring Boot + Thymeleaf CI/CD 배포 성공!");
+        model.addAttribute("message", "Spring Boot + Thymeleaf CI/CD 배포 성공! - On Render");
         model.addAttribute("serverTime", now);
         return "index";
     }
